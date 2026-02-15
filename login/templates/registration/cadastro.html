@@ -1,0 +1,36 @@
+{% load static %}
+<html>
+
+    <head>
+        <style>
+            body {
+                background: #215CAF;
+                color: white
+            }
+
+        </style>
+
+        <link rel="stylesheet" href="{% static 'web.css' %}">
+        
+    </head>
+
+    <body>
+        <div>
+
+        <form class="retangulo"> action="{% url 'cadastro' %}" method="POST">{% csrf_token %}
+            <input type="text" placeholder="Usuario" name="username">
+            <br>
+            <br>
+            <input type="password" placeholder="Senha" name="senha">
+            <br>
+            <br>
+            <input type="submit" value="cadastrar">
+            <br>
+            <br>
+        </form>
+        </div>
+
+
+    </body>
+
+</html>
